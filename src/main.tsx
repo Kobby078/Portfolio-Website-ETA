@@ -10,6 +10,7 @@ import {
   Menu,
   X,
   Github,
+  Linkedin,
   Send,
   Mail,
   MessageCircle,
@@ -41,6 +42,7 @@ import {
   PHONE,
   WHATSAPP,
   GITHUB,
+  LINKEDIN,
   TELEGRAM,
 } from './data'
 import '@fontsource-variable/space-grotesk'
@@ -955,6 +957,9 @@ function App() {
                 <a href={GITHUB} target="_blank" rel="noopener noreferrer" className="magnetic">
                   <Github size={19} /> GitHub <ArrowUpRight size={15} />
                 </a>
+                <a href={LINKEDIN} target="_blank" rel="noopener noreferrer" className="magnetic">
+                  <Linkedin size={18} /> LinkedIn <ArrowUpRight size={15} />
+                </a>
                 <a href={TELEGRAM} target="_blank" rel="noopener noreferrer" className="magnetic">
                   <Send size={18} /> Telegram <ArrowUpRight size={15} />
                 </a>
@@ -1160,6 +1165,9 @@ function App() {
           <div>
             <a href={GITHUB} target="_blank" rel="noopener noreferrer">
               GitHub <ArrowUpRight size={14} />
+            </a>
+            <a href={LINKEDIN} target="_blank" rel="noopener noreferrer">
+              LinkedIn <ArrowUpRight size={14} />
             </a>
             <a href={TELEGRAM} target="_blank" rel="noopener noreferrer">
               Telegram <ArrowUpRight size={14} />
